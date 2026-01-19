@@ -18,7 +18,7 @@ export async function startFetcherWorker(requestId: string) {
   await prisma.request.update({ where: { id: requestId }, data: { status: 'fetching' } });
 
   
-  const falha:number= Math.round(Math.random() * 10) - 2;
+  const falha:number= Math.round(Math.random() * 10) - 1;
   if(falha <=3){
     throw new Error("falha na API");
   }
