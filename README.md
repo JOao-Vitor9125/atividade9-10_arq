@@ -1,3 +1,8 @@
+# ALUNOS: IRAN BARBOSA MATOS
+# JOÃO VITOR ADIERS XAVIER
+
+
+
 # Report System - Event Driven Architecture
 
 Sistema de geração de relatórios assíncrono baseado em eventos, utilizando Node.js, Redis (Pub/Sub) e Workers dedicados.
